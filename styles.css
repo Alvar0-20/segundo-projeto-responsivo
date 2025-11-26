@@ -1,0 +1,136 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+div {
+    display: inline-block;
+    margin-left: 86px;
+}
+
+
+img {
+    width: 468px;
+    height: 400px;
+    margin: 163px 0 0 123px; /* top left right bottom*/
+    display: inline-block;
+}
+
+.link-header {
+    font-weight: 400;
+    margin-right: 32px;
+    line-height: 21px;
+    align-items: center;
+    color: #17233D;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.button-header {
+    font-weight: 500;
+    line-height: 24px;
+    background-color: #6FBF44;
+    border: 1.2px solid #4CB538;
+    border-radius: 6px;
+    width: 124px;
+    height: 51px;
+    color: #FFFFFFFF;
+    margin-left: 42px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+h1 {
+    font-weight: 700;
+    color: #161A49;
+    font-size: 62px;
+    width: 582px;
+    line-height: 82px;
+    margin-bottom: 35px;
+}
+
+p {
+    color: #4B505A;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    width: 493px;
+    margin-bottom: 35px;
+}
+
+.link-main {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: #6FBF44 ;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+
+@media screen and (max-width: 900px) {
+
+    .link-header {
+        display: none;
+    }
+
+    .button-header{
+        position: fixed;
+        right: 15px;
+        top: 15px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column; /* texto em cima + imagem embaixo */
+        align-items: center; 
+        text-align: center;
+        padding: 20px;
+        gap: 24px;
+    }
+
+    img {
+        width: 80%;
+        max-width: 380px;
+        height: auto;
+        margin: 0;
+        order: 2; /* imagem sempre vai pra baixo */
+    }
+
+    main div {
+        order: 1; /* texto sempre em cima */
+        margin-left: 0;
+    }
+
+    h1 {
+        font-size: 28px;
+        width: auto;
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    p {
+        width: auto;
+        font-size: 16px;
+        line-height: 1.4;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .link-main {
+        font-size: 16px;
+    }
+}
