@@ -81,7 +81,7 @@ main {
 }
 
 
-@media screen and (max-width: 900px) {
+@media (max-width: 900px) {
 
     .link-header {
         display: none;
@@ -119,6 +119,7 @@ main {
         font-size: 28px;
         width: auto;
         line-height: 1.2;
+        margin-top: 15px;
         margin-bottom: 16px;
     }
 
